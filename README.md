@@ -15,3 +15,4 @@ AKMM Talents Meet Management System built with Next.js, TypeScript, Tailwind CSS
 npm install
 npm run dev
 ```
+# AKMM-Talents-Meet
